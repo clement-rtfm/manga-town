@@ -1,0 +1,61 @@
+[colors.primary]
+background = "#f9f9f9"
+foreground = "#2D323E"
+
+[colors.cursor]
+text = "#f9f9f9"
+cursor = "#2D323E"
+
+[colors.vi_mode_cursor]
+text = "#f9f9f9"
+cursor = "#2D323E"
+
+[colors.search.matches]
+foreground = "#f9f9f9"
+background = "#2D323E"
+
+[colors.search.focused_match]
+foreground = "CellBackground"
+background = "CellForeground"
+
+[colors.line_indicator]
+foreground = "None"
+background = "None"
+
+[colors.footer_bar]
+foreground = "#848483"
+background = "#2D323E"
+
+[colors.selection]
+text = "CellBackground"
+background = "CellForeground"
+
+[colors.normal]
+black = "#f9f9f9"
+red = "#5B748E"
+green = "#BB718B"
+yellow = "#6790A5"
+blue = "#4AA9CB"
+magenta = "#A09FA0"
+cyan = "#C3B9B3"
+white = "#2D323E"
+
+[colors.bright]
+black = "#848483"
+red = "#5B748E"
+green = "#BB718B"
+yellow = "#6790A5"
+blue = "#4AA9CB"
+magenta = "#A09FA0"
+cyan = "#C3B9B3"
+white = "#2D323E"
+
+[colors.dim]
+black = "#2D323E"
+red = "#5B748E"
+green = "#BB718B"
+yellow = "#6790A5"
+blue = "#4AA9CB"
+magenta = "#A09FA0"
+cyan = "#C3B9B3"
+white = "#848483"
